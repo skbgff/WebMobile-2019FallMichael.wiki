@@ -16,3 +16,5 @@ Evaluation: This ICP was a bit challenging it took me a while to figure out how 
 ![](https://github.com/skbgff/WebMobile-2019FallMichael/blob/master/2019Fall-Web/Lesson2/Documentation/Screen%20Shot%202019-09-13%20at%204.52.42%20PM.png)
 
 ![](https://github.com/skbgff/WebMobile-2019FallMichael/blob/master/2019Fall-Web/Lesson2/Documentation/Screen%20Shot%202019-09-13%20at%205.11.09%20PM.png)
+
+Conclusion: I learned a lot in this ICP I now know the basic of creating a website.
