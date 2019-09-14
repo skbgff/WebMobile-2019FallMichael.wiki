@@ -10,3 +10,9 @@ Workflow: First we learned how to make a header, body, div, class, ul, li ,etc. 
 Parameters: added headers, body, grid, container, pictures, links, and videos.
 
 Evaluation: This ICP was a bit challenging it took me a while to figure out how container and grids worked.
+
+![](https://github.com/skbgff/WebMobile-2019FallMichael/blob/master/2019Fall-Web/Lesson2/Documentation/Screen%20Shot%202019-09-13%20at%204.50.00%20PM.png)
+
+![](https://github.com/skbgff/WebMobile-2019FallMichael/blob/master/2019Fall-Web/Lesson2/Documentation/Screen%20Shot%202019-09-13%20at%204.52.42%20PM.png)
+
+![](https://github.com/skbgff/WebMobile-2019FallMichael/blob/master/2019Fall-Web/Lesson2/Documentation/Screen%20Shot%202019-09-13%20at%205.11.09%20PM.png)
