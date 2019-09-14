@@ -20,5 +20,7 @@ Like the last ICP, this ICP was a little bit challenging but very fun. I was abl
 
 ![](https://github.com/skbgff/WebMobile-2019FallMichael/blob/master/2019Fall-Web/Lesson3/Documentation/Screen%20Shot%202019-09-13%20at%206.33.38%20PM.png)
 
+![](https://github.com/skbgff/WebMobile-2019FallMichael/blob/master/2019Fall-Web/Lesson3/Documentation/Screen%20Shot%202019-09-13%20at%206.36.54%20PM.png)
+
 Conclusion:
 In today's ICP, I learned how to use the math function, how to use if statements, and how to read and output data to user with JavaScript. Making the rock, paper, scissors game with JavaScript was a perfect way to introduce all of these concepts where it wasn't too difficult and didn't take research. After that, learning about bootstrap was so helpful, trying to create the responsive web designs just using css and no bootstrap is so hard and complicated, hopefully I can do it one day, but for today I am very grateful for bootstrap as it helped me understand a lot about HTML and CSS as well.
