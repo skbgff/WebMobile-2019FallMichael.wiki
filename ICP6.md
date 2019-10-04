@@ -12,4 +12,8 @@ Evaluation: This ICP was a bit challenging it took me a while to figure out how 
 
 ![](https://github.com/skbgff/WebMobile-2019FallMichael/blob/master/2019Fall-Web/Web_Lesson6/Documentation/Screen%20Shot%202019-10-04%20at%2012.04.39%20AM.png)
 
+![](https://github.com/skbgff/WebMobile-2019FallMichael/blob/master/2019Fall-Web/Web_Lesson6/Documentation/Screen%20Shot%202019-10-04%20at%2012.04.52%20AM.png)
+
+![](https://github.com/skbgff/WebMobile-2019FallMichael/blob/master/2019Fall-Web/Web_Lesson6/Documentation/Screen%20Shot%202019-10-04%20at%2012.05.56%20AM.png)
+
 Summary: This ICP was challenging but very interesting and fun to figure out.
