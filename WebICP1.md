@@ -13,7 +13,7 @@ Workflow: First we learned how to ask permission to connect to the web. Then we 
 
 ![](https://github.com/skbgff/WebMobile-2019FallMichael/blob/master/2019Fall-Web/MobileICP1/Documentation/Screen%20Shot%202019-10-23%20at%2011.57.08%20PM.png)
 
-https://github.com/skbgff/WebMobile-2019FallMichael/blob/master/2019Fall-Web/MobileICP1/Documentation/Screen%20Shot%202019-10-23%20at%2011.57.21%20PM.png
+![](https://github.com/skbgff/WebMobile-2019FallMichael/blob/master/2019Fall-Web/MobileICP1/Documentation/Screen%20Shot%202019-10-23%20at%2011.57.21%20PM.png)
 
 ![](https://github.com/skbgff/WebMobile-2019FallMichael/blob/master/2019Fall-Web/MobileICP1/Documentation/Screen%20Shot%202019-10-24%20at%2012.09.14%20AM.png)
 
